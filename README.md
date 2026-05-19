@@ -27,7 +27,11 @@ A fully responsive, dynamic Blog Management System built with Core PHP, MySQL, a
 1. **Prerequisites:** Install [XAMPP](https://www.apachefriends.org/index.html) or any LAMP/LEMP stack.
 2. **Clone the repository:**
    ```bash
+<<<<<<< HEAD
    git clone https://github.com/OJASWANI-tech/blog-management-system.git
+=======
+   git clone https://github.com/Piyush00715/blog-management-system.git
+>>>>>>> 56c3232 (Add detailed README.md)
    ```
 3. **Move files to your server directory:** 
    Place the project folder inside `C:\xampp\htdocs\` (if using XAMPP).
@@ -53,7 +57,14 @@ A fully responsive, dynamic Blog Management System built with Core PHP, MySQL, a
      ```
 6. **Run the application:** Go to `http://localhost/blog-management-system/` in your browser.
 
+<<<<<<< HEAD
 live website link-https://bloghub.great-site.net/
+=======
+## 🔑 Default Admin Credentials
+If you used the `setup.sql` file, you can access the admin panel at `/admin/login.php` using:
+- **Username:** `admin`
+- **Password:** `password123`
+>>>>>>> 56c3232 (Add detailed README.md)
 
 ---
 *Built for learning and demonstrating real-world Full-Stack PHP development.*
