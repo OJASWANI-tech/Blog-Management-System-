@@ -1,0 +1,10 @@
+# Ignore the configuration file with database credentials
+config.php
+
+# Ignore user uploaded images
+assets/img/*
+!assets/img/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
